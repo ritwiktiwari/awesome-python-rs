@@ -166,6 +166,7 @@
 
 ## Testing
 
+- [rpytest](https://github.com/neul-labs/rpytest) - Drop-in pytest runner with a Rust CLI and a warm Python daemon, keeping existing tests, plugins and command-line options unchanged.
 - [supercov](https://github.com/supercorp-ai/supercov) - Line, branch and MC/DC coverage per test for pytest and unittest runs, measured by a Rust CLI installed from PyPI.
 
 ## Tokenization & ML
