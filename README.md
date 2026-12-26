@@ -114,6 +114,7 @@
 
 ## Miscellaneous
 
+- [fast-langgraph](https://github.com/neul-labs/fast-langgraph) - Rust accelerators for LangGraph, including checkpoint storage, state updates, executor reuse, and response caching.
 - [pycrdt](https://github.com/jupyter-server/pycrdt) - Python bindings for the Yrs Rust CRDT implementation (collaborative editing).
 - [pyxel](https://github.com/kitao/pyxel) - A retro game engine for Python, with core written in Rust.
 - [ry](https://github.com/jessekrubin/ry) - Collection of Python bindings to Rust crates providing utilities for async HTTP, datetime, file I/O, and compression.
